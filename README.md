@@ -1,4 +1,5 @@
 # Open Animation Studio — Kvadrat Kozlar
+[O‘zbekcha qo‘llanma](docs/UZ.md) · [Ўзбекча кирилл](docs/UZ-CYR.md) | [Contributing](CONTRIBUTING.md) | v0.1.1
 A lightweight, offline-first open animation toolkit for creating editable animated scenes and preview videos from one short prompt. An Uzbek-led project, with English, Uzbek (Latin/Cyrillic), and Russian keyword support.
 
 ## Quick start
@@ -17,7 +18,7 @@ Open `demo/animation.blend` in Blender to edit the rig, geometry, camera and ani
 - Compiles a short prompt to a deterministic shot timeline, supporting walk, jump, wave and dance, garden/winter/beach/studio, four colors, ordered actions, landscape and portrait output.
 - Constructs a new original geometric 3D character with 13 editable skeleton bones, independently keyframed limbs, simple expression/blink and moving camera.
 - Produces an editable .blend plus optional H.264 MP4 and machine-readable test results without an account.
-- The software-rendered preview uses Blender Workbench, not a cinematic neural renderer. 3D floor checks inspect shoe bounds at sampled integer frames; they are not full mesh collision or foot-sliding certification.
+- The default preview uses Blender Workbench; the optional studio mode uses CPU Cycles. Neither is a cinematic neural renderer. 3D floor checks inspect shoe bounds at sampled integer frames; they are not full mesh collision or foot-sliding certification.
 - This is a limited procedural offline planner, **not** a general text-to-3D model, arbitrary asset generator or production-quality voice model. Unsupported actions are rejected when no supported action is found. Extra prose is not semantically understood. It does not automatically produce dialogue, lip-sync, music or an arbitrary character. The 3D engine is a new Blender adapter, not a verified port of the previous SquareEyes native C++ renderer.
 
 ## Reusable 2D tools
@@ -45,3 +46,25 @@ See `TESTING.md` and `skills/prompt-animation/SKILL.md`.
 - Schema-constrained optional local language model planner, multi-actor direction and reusable shot libraries.
 - Original custom asset pipeline and user-supplied dialogue-to-viseme tools, evaluated on real clips.
 - Tests, diagnostics, issue reports and honest reproducible examples welcome. Never commit credentials, private source art, third-party films or recordings.
+
+## Language and onboarding (v0.1.1)
+
+[O‘zbekcha qo‘llanma](docs/UZ.md) · [Example prompts](examples/prompts.json) · [Contributing](CONTRIBUTING.md)
+
+Check software prerequisites before creating files: `python animate.py --doctor`.
+Preview just the generated storyboard without starting Blender: `python animate.py "jump then wave" --plan-only`.
+For CPU physically based lighting and shadows, opt in to `--quality studio`. The default fast Workbench preview is unchanged. Studio is a low-sample Cycles preview, not final cinematic quality.
+
+![Original studio-rendered robot demo](docs/demo-studio.gif)
+
+Reproduce the silent original demo shown above:
+```sh
+python animate.py "Кўк робот қорда сакрайди ва салом беради" --out studio1 --seconds 2 --fps 12 --width 480 --height 270 --quality studio
+```
+
+Run all local regression suites (Python dependencies from the 2D module and Node required):
+```sh
+python scripts/check.py
+```
+For the standard-library-only CLI checks: `python scripts/check.py --3d-only`.
+[Changelog](CHANGELOG.md) · [Bug reports](https://github.com/Makceve/OpenAnimationStudio/issues/new/choose)

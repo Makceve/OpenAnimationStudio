@@ -3,17 +3,26 @@ import bpy, math, sys, json
 from pathlib import Path
 from mathutils import Vector
 root=Path(sys.argv[sys.argv.index('--')+1]); render=sys.argv[-1]=='render'
-p=json.loads((root/'storyboard.json').read_text())
+p=json.loads((root/'storyboard.json').read_text(encoding='utf-8'))
 bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
 sc=bpy.context.scene
-sc.render.engine='BLENDER_WORKBENCH'
+quality=p.get('quality','preview')
+sc.render.engine='CYCLES' if quality=='studio' else 'BLENDER_WORKBENCH'
+if quality=='studio':
+    sc.cycles.device='CPU';sc.cycles.samples=40;sc.cycles.use_denoising=False
+    sc.cycles.max_bounces=4;sc.cycles.diffuse_bounces=2;sc.cycles.glossy_bounces=2
+    sc.view_settings.view_transform='AgX'
+    sc.world.use_nodes=True;bg=sc.world.node_tree.nodes.get('Background');bg.inputs['Color'].default_value=(.38,.52,.72,1);bg.inputs['Strength'].default_value=.22
 sc.render.resolution_x=p['width'];sc.render.resolution_y=p['height'];sc.render.resolution_percentage=100
 sc.render.fps=p['fps'];sc.frame_start=1;sc.frame_end=p['frames']
 sh=sc.display.shading
 sh.light='STUDIO';sh.studiolight_rotate_z=0.25;sh.color_type='MATERIAL';sh.show_shadows=True;sh.show_cavity=True;sh.cavity_type='BOTH';sh.curvature_ridge_factor=1.1;sh.curvature_valley_factor=.85;sh.show_specular_highlight=True;sh.background_type='WORLD';sh.show_object_outline=False
 sc.world.color=(.09,.13,.17)
 def mat(name,c):
-    m=bpy.data.materials.new(name);m.diffuse_color=(*c,1);return m
+    m=bpy.data.materials.new(name);m.diffuse_color=(*c,1)
+    if quality=='studio':
+        m.use_nodes=True;bs=m.node_tree.nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(*(v*.56 for v in c),1) if name=='Coat' else (*c,1);bs.inputs['Roughness'].default_value=.42 if name in ('Coat','Steel') else .58;bs.inputs['Metallic'].default_value=.32 if name=='Steel' else 0
+    return m
 palette={'blue':(.16,.47,.86),'red':(.84,.32,.29),'green':(.27,.68,.42),'amber':(.94,.55,.18)}
 coat=mat('Coat',palette[p['character']]);warm=mat('Cream',(.98,.91,.72));dark=mat('Ink',(.045,.07,.12));metal=mat('Steel',(.32,.42,.54));mint=mat('Mint',(.23,.65,.56));rose=mat('Coral',(.96,.42,.38))
 floor=mat('Ground',{'garden':(.29,.56,.42),'winter':(.75,.87,.93),'studio':(.30,.38,.47),'beach':(.83,.68,.42)}[p['environment']])
@@ -87,6 +96,22 @@ if p['environment']!='studio':
 else:
     for x,c in [(-3,mint),(3,rose)]:
         mesh('Stage block',(x,2,.6),(.6,.6,.6),c)
+if quality=='studio':
+    def area(name,loc,target,power,size,color):
+        d=bpy.data.lights.new(name,'AREA'); d.energy=power; d.shape='DISK'; d.size=size; d.color=color
+        ob=bpy.data.objects.new(name,d); sc.collection.objects.link(ob);ob.location=loc
+        ob.rotation_euler=(Vector(target)-ob.location).to_track_quat('-Z','Y').to_euler()
+    area('Soft warm key',(-3,-4,6),(0,0,1),650,4,(1,.83,.68))
+    area('Cool fill',(5,-2,4),(0,0,1),350,5,(.66,.83,1))
+    area('Rim glow',(1,5,5),(0,0,1),900,3,(1,.91,.72))
+    if p['environment'] in ('garden','winter'):
+        snow=mat('Snow highlights',(.94,.98,1))
+        gravel=mat('Soft path',(.50,.63,.59) if p['environment']=='garden' else (.83,.91,.96))
+        mesh('Curved stage path',(0,0,-.035),(2.7,1.3,.035),gravel,'sphere')
+        for j,(x,y,r) in enumerate([(-2.7,.8,.28),(2.6,1.25,.40),(-1.8,2.8,.22),(2,3.1,.34),(-4.5,1.4,.33)]):
+            mesh('Ground accent '+str(j),(x,y,.07),(r,r*.85,r*.45),snow if p['environment']=='winter' else mint,'sphere')
+        for j,(x,y,siz) in enumerate([(-4,7,1.4),(0,8,1.3),(4,7,1.6)]):
+            mesh('Distant rounded hill '+str(j),(x,y,.24),(siz*1.5,siz,.92),snow if p['environment']=='winter' else floor,'sphere')
 # Invisible skeleton remains accessible for editing.
 rig.show_in_front=True
 PB=rig.pose.bones
@@ -157,7 +182,7 @@ for obj in [rig,cam,cam.data]:
     if obj.animation_data and obj.animation_data.action:
         for fc in obj.animation_data.action.fcurves:
             for k in fc.keyframe_points:k.interpolation='LINEAR'
-qa={'passed':minfloor>=-1e-5,'frames_sampled':p['frames'],'min_shoe_bound_z':round(minfloor,6),'max_shoe_bound_z':round(maxfloor,6),'bone_count':len(PB),'shot_count':len(p['shots']),'limitations':['shoe bounding-box floor check at integer frames only','not full mesh collision or foot-slip certification','no automated lip sync in 3D backend']}
+qa={'passed':minfloor>=-1e-5,'quality':quality,'renderer':sc.render.engine,'frames_sampled':p['frames'],'min_shoe_bound_z':round(minfloor,6),'max_shoe_bound_z':round(maxfloor,6),'bone_count':len(PB),'shot_count':len(p['shots']),'limitations':['shoe bounding-box floor check at integer frames only','not full mesh collision or foot-slip certification','no automated lip sync in 3D backend']}
 (root/'scene_qa.json').write_text(json.dumps(qa,indent=2))
 sc.render.image_settings.file_format='FFMPEG';sc.render.ffmpeg.format='MPEG4';sc.render.ffmpeg.codec='H264';sc.render.ffmpeg.constant_rate_factor='MEDIUM'
 sc.render.filepath='//animation.mp4'

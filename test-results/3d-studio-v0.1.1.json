@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "quality": "studio",
+  "renderer": "CYCLES",
+  "frames_sampled": 24,
+  "min_shoe_bound_z": 0.0,
+  "max_shoe_bound_z": 0.825496,
+  "bone_count": 13,
+  "shot_count": 2,
+  "limitations": [
+    "shoe bounding-box floor check at integer frames only",
+    "not full mesh collision or foot-slip certification",
+    "no automated lip sync in 3D backend"
+  ],
+  "reopen": {
+    "reopened": true,
+    "bones": 13,
+    "sampled_frames": 24,
+    "normalized_camera_bounds": [
+      0.32853,
+      0.06144,
+      0.70782,
+      0.90693
+    ],
+    "clipped_frames": [],
+    "minimum_shoe_z": 0.0,
+    "passed": true
+  },
+  "video": {
+    "width": 480,
+    "height": 270,
+    "r_frame_rate": "12/1",
+    "nb_read_frames": "24"
+  },
+  "elapsed_seconds": 174.0
+}

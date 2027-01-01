@@ -1,0 +1,6 @@
+[
+  {"name":"Snow garden / O‘zbekcha","prompt":"Кўк робот қорда сакрайди ва салом беради","actions":["jump","wave"],"environment":"winter"},
+  {"name":"Bot on a beach","prompt":"red robot walks then dances on a beach","actions":["walk","dance"],"environment":"beach"},
+  {"name":"Tanlov studiyasi","prompt":"yashil robot xonada yuradi va raqsga tushadi","actions":["walk","dance"],"environment":"studio"},
+  {"name":"Русский пример","prompt":"синий робот прыгает и машет в саду","actions":["jump","wave"],"environment":"garden"}
+]

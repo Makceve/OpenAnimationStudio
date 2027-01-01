@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "quality": "preview",
+  "renderer": "BLENDER_WORKBENCH",
+  "frames_sampled": 24,
+  "min_shoe_bound_z": -0.0,
+  "max_shoe_bound_z": 0.0,
+  "bone_count": 13,
+  "shot_count": 2,
+  "limitations": [
+    "shoe bounding-box floor check at integer frames only",
+    "not full mesh collision or foot-slip certification",
+    "no automated lip sync in 3D backend"
+  ],
+  "reopen": {
+    "reopened": true,
+    "bones": 13,
+    "sampled_frames": 24,
+    "normalized_camera_bounds": [
+      0.13419,
+      0.20396,
+      0.87873,
+      0.77841
+    ],
+    "clipped_frames": [],
+    "minimum_shoe_z": -0.0,
+    "passed": true
+  },
+  "elapsed_seconds": 6.91
+}
