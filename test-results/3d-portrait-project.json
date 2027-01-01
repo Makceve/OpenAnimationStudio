@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "frames_sampled": 72,
+  "min_shoe_bound_z": -0.0,
+  "max_shoe_bound_z": 0.0,
+  "bone_count": 13,
+  "shot_count": 1,
+  "limitations": [
+    "shoe bounding-box floor check at integer frames only",
+    "not full mesh collision or foot-slip certification",
+    "no automated lip sync in 3D backend"
+  ],
+  "reopen": {
+    "reopened": true,
+    "bones": 13,
+    "sampled_frames": 72,
+    "normalized_camera_bounds": [
+      0.15949,
+      0.22813,
+      0.88154,
+      0.75872
+    ],
+    "clipped_frames": [],
+    "minimum_shoe_z": -0.0,
+    "passed": true
+  },
+  "elapsed_seconds": 5.19
+}

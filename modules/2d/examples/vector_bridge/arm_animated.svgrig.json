@@ -1,0 +1,174 @@
+{
+  "format": "svg-live2d.studio",
+  "version": 2,
+  "title": "arm",
+  "view": [
+    0.0,
+    0.0,
+    320.0,
+    320.0
+  ],
+  "source": {
+    "name": "arm.svg",
+    "sha256": null,
+    "svg": [
+      "svg",
+      {
+        "viewBox": "0 0 320 320",
+        "xmlns": "http://www.w3.org/2000/svg"
+      },
+      [
+        "rect",
+        {
+          "id": "paper",
+          "width": "320",
+          "height": "320",
+          "fill": "#EFF4F0"
+        }
+      ],
+      [
+        "path",
+        {
+          "id": "body",
+          "d": "M60 115Q110 100 125 146L122 238H64Z",
+          "fill": "#427A7A"
+        }
+      ],
+      [
+        "path",
+        {
+          "id": "arm",
+          "d": "M117 134Q130 129 141 134L208 182Q219 189 209 202L181 207L110 157Z",
+          "fill": "#D28B5A",
+          "stroke": "#8D563A",
+          "stroke-width": "3"
+        }
+      ],
+      [
+        "circle",
+        {
+          "id": "joint",
+          "cx": "120",
+          "cy": "146",
+          "r": "8",
+          "fill": "#E7B658"
+        }
+      ]
+    ]
+  },
+  "rig": {
+    "parameters": {
+      "wave": {
+        "min": 0,
+        "max": 1,
+        "default": 0
+      }
+    },
+    "bone": null,
+    "surfaces": [],
+    "eyes": [],
+    "strands": [],
+    "occlusion": [],
+    "physics": [],
+    "bones": [
+      {
+        "id": "shoulder",
+        "x": 120,
+        "y": 146,
+        "length": 100,
+        "angle": 0,
+        "drivers": {
+          "angle": [
+            {
+              "parameter": "wave",
+              "gain": -60
+            }
+          ]
+        }
+      }
+    ],
+    "skins": [
+      {
+        "id": "arm_skin",
+        "target": "arm",
+        "mesh": {
+          "vertices": [
+            [
+              100,
+              122
+            ],
+            [
+              230,
+              122
+            ],
+            [
+              230,
+              218
+            ],
+            [
+              100,
+              218
+            ]
+          ],
+          "triangles": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        "vertexWeights": [
+          {
+            "shoulder": 1
+          },
+          {
+            "shoulder": 1
+          },
+          {
+            "shoulder": 1
+          },
+          {
+            "shoulder": 1
+          }
+        ]
+      }
+    ]
+  },
+  "pose": {
+    "wave": 0
+  },
+  "animation": {
+    "duration": 2,
+    "loop": true,
+    "tracks": {
+      "wave": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "history": {
+    "cursor": 0,
+    "entries": []
+  },
+  "revision": 1,
+  "provenance": {
+    "source": "created-in-studio"
+  }
+}

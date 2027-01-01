@@ -1,0 +1,27 @@
+{
+  "shots": 2,
+  "backends": [
+    "squareeyes",
+    "charai"
+  ],
+  "frames": 33,
+  "duration": 2.75,
+  "width": 960,
+  "height": 540,
+  "fps": 12,
+  "decode_verified": true,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "12/1",
+        "duration": "2.750000",
+        "nb_read_frames": "33"
+      }
+    ]
+  }
+}

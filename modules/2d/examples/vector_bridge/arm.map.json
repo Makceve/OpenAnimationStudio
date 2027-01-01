@@ -1,0 +1,38 @@
+{
+  "format": "squareeyes-svg-layer-map.v1",
+  "source_sha256": "7345a7c7e63b9f0f5fe6d9f586d484c272d4b3e57a97768194d749c2b238e5f3",
+  "source_name": "arm.svg",
+  "view": [
+    0.0,
+    0.0,
+    320.0,
+    320.0
+  ],
+  "mapping": {
+    "body": {
+      "id": "body",
+      "tag": "path",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    },
+    "arm": {
+      "id": "arm",
+      "tag": "path",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    },
+    "pivot": {
+      "id": "joint",
+      "tag": "circle",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    }
+  },
+  "native_rig_authored": false
+}

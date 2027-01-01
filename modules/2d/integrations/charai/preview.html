@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>SquareEyes / CharAI rehearsal</title>
+<style>body{margin:0;padding:1em;font:16px system-ui;background:#182233;color:white}main{max-width:1024px;margin:auto}#view{aspect-ratio:16/9;background:linear-gradient(#dcefff 0 83%,#a4c89c 83%);overflow:hidden}#chars{width:100%;height:100%} textarea{width:100%;height:9em;box-sizing:border-box}input{width:70%}button{padding:.7em;margin:.4em}pre{white-space:pre-wrap}</style></head><body><main><h1>CharAI rehearsal</h1><div id="view"><div id="chars"></div></div><button id="play">Play</button><input id="range" type="range" min="0" max="6" value="0" step=".01"><output id="time">0.00</output><textarea id="script">film "First rehearsal" 6s
+stage width=1280 ground=600
+actor A = skin mannequin at 200
+0.0 A: walk(to=520), face(happy)
+3.0 A: wave()
+4.8 A: face(surprised)</textarea><button id="apply">Validate and preview</button><pre id="diag"></pre><small>CharAI engine by riponcm and contributors (Apache 2.0). Blank mannequin rig. Silent preview, not a finished cartoon.</small></main>
+<script src="vendor/dist/char.js"></script><script src="vendor/skins/mannequin.js"></script><script src="bridge.js"></script><script>
+let m, raf=0;const el=id=>document.getElementById(id);
+function stop(){cancelAnimationFrame(raf);raf=0;el('play').textContent='Play';}
+function seek(t){if(!m)return; m.seek(t);el('range').value=t;el('time').value=t.toFixed(2);}
+function apply(){stop();if(m)m.destroy();m=null;try{m=KvadratCharAI.compile(el('script').value,el('chars'),CharSkins);el('chars').style.width='100%';el('chars').style.height='100%';el('range').max=m.duration;el('diag').textContent=m.diagnostics.map(d=>d.severity+': '+d.message).join('\n');seek(0);}catch(e){el('diag').textContent=e.message;}}
+el('apply').onclick=apply;el('range').oninput=()=>{stop();seek(+el('range').value);};
+el('play').onclick=()=>{if(!m)return;if(raf){stop();return}if(+el('range').value>=m.duration)seek(0);let start=performance.now()-1000*+el('range').value;el('play').textContent='Pause';function tick(now){let t=Math.min(m.duration,(now-start)/1000);seek(t);if(t<m.duration)raf=requestAnimationFrame(tick);else stop();}raf=requestAnimationFrame(tick);};
+window.seek=seek;apply();
+</script></body></html>

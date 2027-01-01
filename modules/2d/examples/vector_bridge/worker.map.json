@@ -1,0 +1,89 @@
+{
+  "format": "squareeyes-svg-layer-map.v1",
+  "source_sha256": "2911088980938c24ac5273905be282d2eccaf18260fb0cf26afb31b084eba44d",
+  "source_name": "worker.svg",
+  "view": [
+    0.0,
+    0.0,
+    320.0,
+    320.0
+  ],
+  "mapping": {
+    "body": {
+      "id": "body",
+      "tag": "g",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    },
+    "head": {
+      "id": "head",
+      "tag": "g",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    },
+    "left_arm": {
+      "id": "leftArm",
+      "tag": "g",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": "rotate(13 110 150)"
+    },
+    "right_arm": {
+      "id": "rightArm",
+      "tag": "g",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": "rotate(-13 210 150)"
+    },
+    "left_leg": {
+      "id": "leftLeg",
+      "tag": "g",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    },
+    "right_leg": {
+      "id": "rightLeg",
+      "tag": "g",
+      "ancestors": [
+        "svg"
+      ],
+      "transform": ""
+    },
+    "eye_l": {
+      "id": "leftEye",
+      "tag": "g",
+      "ancestors": [
+        "svg",
+        "head"
+      ],
+      "transform": ""
+    },
+    "eye_r": {
+      "id": "rightEye",
+      "tag": "g",
+      "ancestors": [
+        "svg",
+        "head"
+      ],
+      "transform": ""
+    },
+    "mouth": {
+      "id": "mouth",
+      "tag": "g",
+      "ancestors": [
+        "svg",
+        "head"
+      ],
+      "transform": ""
+    }
+  },
+  "native_rig_authored": false
+}

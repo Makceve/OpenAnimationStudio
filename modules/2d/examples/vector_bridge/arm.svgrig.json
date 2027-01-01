@@ -1,0 +1,81 @@
+{
+  "format": "svg-live2d.studio",
+  "version": 2,
+  "title": "arm",
+  "view": [
+    0.0,
+    0.0,
+    320.0,
+    320.0
+  ],
+  "source": {
+    "name": "arm.svg",
+    "sha256": null,
+    "svg": [
+      "svg",
+      {
+        "viewBox": "0 0 320 320",
+        "xmlns": "http://www.w3.org/2000/svg"
+      },
+      [
+        "rect",
+        {
+          "id": "paper",
+          "width": "320",
+          "height": "320",
+          "fill": "#EFF4F0"
+        }
+      ],
+      [
+        "path",
+        {
+          "id": "body",
+          "d": "M60 115Q110 100 125 146L122 238H64Z",
+          "fill": "#427A7A"
+        }
+      ],
+      [
+        "path",
+        {
+          "id": "arm",
+          "d": "M117 134Q130 129 141 134L208 182Q219 189 209 202L181 207L110 157Z",
+          "fill": "#D28B5A",
+          "stroke": "#8D563A",
+          "stroke-width": "3"
+        }
+      ],
+      [
+        "circle",
+        {
+          "id": "joint",
+          "cx": "120",
+          "cy": "146",
+          "r": "8",
+          "fill": "#E7B658"
+        }
+      ]
+    ]
+  },
+  "rig": {
+    "parameters": {},
+    "bone": null,
+    "surfaces": [],
+    "eyes": [],
+    "strands": [],
+    "occlusion": [],
+    "physics": []
+  },
+  "pose": {},
+  "animation": {
+    "duration": 2.0,
+    "tracks": {}
+  },
+  "history": {
+    "cursor": 0,
+    "entries": []
+  },
+  "revision": 0,
+  "provenance": {
+    "source": "created-in-studio"
+  }
+}

@@ -1,0 +1,4 @@
+film "Backend cut" 1s
+stage width=1280 ground=600
+actor A = skin mannequin at 520
+0.0 A: face(happy)

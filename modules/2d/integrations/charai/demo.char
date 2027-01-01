@@ -1,0 +1,6 @@
+film "First rehearsal" 6s
+stage width=1280 ground=600
+actor A = skin mannequin at 200
+0.0 A: walk(to=520), face(happy)
+3.0 A: wave()
+4.8 A: face(surprised)

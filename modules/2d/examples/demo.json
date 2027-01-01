@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "title": "New procedural robot demo",
+  "width": 960,
+  "height": 540,
+  "fps": 12,
+  "duration": 2,
+  "bpm": 120,
+  "camera": [
+    [
+      0,
+      [
+        480,
+        270,
+        1
+      ]
+    ],
+    [
+      2,
+      [
+        480,
+        270,
+        1
+      ]
+    ]
+  ],
+  "actors": [
+    {
+      "id": "robot",
+      "kind": "APRICOT",
+      "root": [
+        [
+          0,
+          [
+            480,
+            445
+          ]
+        ],
+        [
+          2,
+          [
+            480,
+            445
+          ]
+        ]
+      ],
+      "height": 170,
+      "arm_lengths": [
+        0.15,
+        0.15
+      ],
+      "targets": {},
+      "eye": [
+        [
+          0,
+          1
+        ],
+        [
+          0.9,
+          1
+        ],
+        [
+          1.0,
+          0.12
+        ],
+        [
+          1.1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "props": [],
+  "obstacles": [],
+  "ik_tolerance": 2,
+  "contact_tolerance": 1,
+  "collision_tolerance": 25
+}

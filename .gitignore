@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.blend
+*.blend1
+*.mp4
+*.wav
+.env
+*.pem
+*.key
+output/
+demo/
+preview/
+demo2d/
+node_modules/

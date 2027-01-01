@@ -1,0 +1,762 @@
+{
+  "APRICOT": [
+    {
+      "name": "apricot | leg_L",
+      "bone": "LEG_L",
+      "box": [
+        -0.30000000000000004,
+        0,
+        -0.16,
+        0.5
+      ],
+      "pivot": [
+        -0.23,
+        0.48
+      ],
+      "im": "apricot_leg_L.png"
+    },
+    {
+      "name": "apricot | leg_R",
+      "bone": "LEG_R",
+      "box": [
+        0.16,
+        0,
+        0.30000000000000004,
+        0.5
+      ],
+      "pivot": [
+        0.23,
+        0.48
+      ],
+      "im": "apricot_leg_R.png"
+    },
+    {
+      "name": "apricot | body",
+      "bone": "BODY",
+      "box": [
+        -0.53,
+        0.42,
+        0.53,
+        1.6
+      ],
+      "pivot": [
+        0,
+        1.0
+      ],
+      "im": "apricot_body.png"
+    },
+    {
+      "name": "apricot | arm_L",
+      "bone": "ARM_L",
+      "box": [
+        -0.55,
+        0.52,
+        -0.43,
+        1.08
+      ],
+      "pivot": [
+        -0.49,
+        1.04
+      ],
+      "im": "apricot_arm_L.png"
+    },
+    {
+      "name": "apricot | eye_L",
+      "bone": "EYE_L",
+      "box": [
+        -0.28,
+        1.08,
+        -0.1,
+        1.35
+      ],
+      "pivot": [
+        -0.19,
+        1.215
+      ],
+      "im": "apricot_eye_L.png"
+    },
+    {
+      "name": "apricot | arm_R",
+      "bone": "ARM_R",
+      "box": [
+        0.43,
+        0.52,
+        0.55,
+        1.08
+      ],
+      "pivot": [
+        0.49,
+        1.04
+      ],
+      "im": "apricot_arm_R.png"
+    },
+    {
+      "name": "apricot | eye_R",
+      "bone": "EYE_R",
+      "box": [
+        0.1,
+        1.08,
+        0.28,
+        1.35
+      ],
+      "pivot": [
+        0.19,
+        1.215
+      ],
+      "im": "apricot_eye_R.png"
+    },
+    {
+      "name": "apricot | mouth",
+      "bone": "MOUTH",
+      "box": [
+        -0.12,
+        0.79,
+        0.12,
+        0.95
+      ],
+      "pivot": [
+        0,
+        0.87
+      ],
+      "im": "apricot_mouth.png"
+    },
+    {
+      "name": "apricot | antenna",
+      "bone": "TOP",
+      "box": [
+        -0.045,
+        1.54,
+        0.045,
+        1.78
+      ],
+      "pivot": [
+        0,
+        1.55
+      ],
+      "im": "apricot_antenna.png"
+    },
+    {
+      "name": "apricot | antenna_light",
+      "bone": "TOP",
+      "box": [
+        -0.1,
+        1.73,
+        0.1,
+        1.91
+      ],
+      "pivot": [
+        0,
+        1.83
+      ],
+      "im": "apricot_antenna_light.png"
+    }
+  ],
+  "BLUEBERRY": [
+    {
+      "name": "blueberry | leg_L",
+      "bone": "LEG_L",
+      "box": [
+        -0.30000000000000004,
+        0,
+        -0.16,
+        0.5
+      ],
+      "pivot": [
+        -0.23,
+        0.48
+      ],
+      "im": "blueberry_leg_L.png"
+    },
+    {
+      "name": "blueberry | leg_R",
+      "bone": "LEG_R",
+      "box": [
+        0.16,
+        0,
+        0.30000000000000004,
+        0.5
+      ],
+      "pivot": [
+        0.23,
+        0.48
+      ],
+      "im": "blueberry_leg_R.png"
+    },
+    {
+      "name": "blueberry | body",
+      "bone": "BODY",
+      "box": [
+        -0.53,
+        0.42,
+        0.53,
+        1.6
+      ],
+      "pivot": [
+        0,
+        1.0
+      ],
+      "im": "blueberry_body.png"
+    },
+    {
+      "name": "blueberry | arm_L",
+      "bone": "ARM_L",
+      "box": [
+        -0.55,
+        0.52,
+        -0.43,
+        1.08
+      ],
+      "pivot": [
+        -0.49,
+        1.04
+      ],
+      "im": "blueberry_arm_L.png"
+    },
+    {
+      "name": "blueberry | eye_L",
+      "bone": "EYE_L",
+      "box": [
+        -0.28,
+        1.08,
+        -0.1,
+        1.35
+      ],
+      "pivot": [
+        -0.19,
+        1.215
+      ],
+      "im": "blueberry_eye_L.png"
+    },
+    {
+      "name": "blueberry | arm_R",
+      "bone": "ARM_R",
+      "box": [
+        0.43,
+        0.52,
+        0.55,
+        1.08
+      ],
+      "pivot": [
+        0.49,
+        1.04
+      ],
+      "im": "blueberry_arm_R.png"
+    },
+    {
+      "name": "blueberry | eye_R",
+      "bone": "EYE_R",
+      "box": [
+        0.1,
+        1.08,
+        0.28,
+        1.35
+      ],
+      "pivot": [
+        0.19,
+        1.215
+      ],
+      "im": "blueberry_eye_R.png"
+    },
+    {
+      "name": "blueberry | mouth",
+      "bone": "MOUTH",
+      "box": [
+        -0.12,
+        0.79,
+        0.12,
+        0.95
+      ],
+      "pivot": [
+        0,
+        0.87
+      ],
+      "im": "blueberry_mouth.png"
+    },
+    {
+      "name": "blueberry | antenna",
+      "bone": "TOP",
+      "box": [
+        -0.045,
+        1.54,
+        0.045,
+        1.78
+      ],
+      "pivot": [
+        0,
+        1.55
+      ],
+      "im": "blueberry_antenna.png"
+    },
+    {
+      "name": "blueberry | antenna_light",
+      "bone": "TOP",
+      "box": [
+        -0.1,
+        1.73,
+        0.1,
+        1.91
+      ],
+      "pivot": [
+        0,
+        1.83
+      ],
+      "im": "blueberry_antenna_light.png"
+    }
+  ],
+  "BANANA": [
+    {
+      "name": "banana | leg_L",
+      "bone": "LEG_L",
+      "box": [
+        -0.30000000000000004,
+        0,
+        -0.16,
+        0.5
+      ],
+      "pivot": [
+        -0.23,
+        0.48
+      ],
+      "im": "banana_leg_L.png"
+    },
+    {
+      "name": "banana | leg_R",
+      "bone": "LEG_R",
+      "box": [
+        0.16,
+        0,
+        0.30000000000000004,
+        0.5
+      ],
+      "pivot": [
+        0.23,
+        0.48
+      ],
+      "im": "banana_leg_R.png"
+    },
+    {
+      "name": "banana | body",
+      "bone": "BODY",
+      "box": [
+        -0.53,
+        0.42,
+        0.53,
+        1.6
+      ],
+      "pivot": [
+        0,
+        1.0
+      ],
+      "im": "banana_body.png"
+    },
+    {
+      "name": "banana | arm_L",
+      "bone": "ARM_L",
+      "box": [
+        -0.55,
+        0.52,
+        -0.43,
+        1.08
+      ],
+      "pivot": [
+        -0.49,
+        1.04
+      ],
+      "im": "banana_arm_L.png"
+    },
+    {
+      "name": "banana | eye_L",
+      "bone": "EYE_L",
+      "box": [
+        -0.28,
+        1.08,
+        -0.1,
+        1.35
+      ],
+      "pivot": [
+        -0.19,
+        1.215
+      ],
+      "im": "banana_eye_L.png"
+    },
+    {
+      "name": "banana | arm_R",
+      "bone": "ARM_R",
+      "box": [
+        0.43,
+        0.52,
+        0.55,
+        1.08
+      ],
+      "pivot": [
+        0.49,
+        1.04
+      ],
+      "im": "banana_arm_R.png"
+    },
+    {
+      "name": "banana | eye_R",
+      "bone": "EYE_R",
+      "box": [
+        0.1,
+        1.08,
+        0.28,
+        1.35
+      ],
+      "pivot": [
+        0.19,
+        1.215
+      ],
+      "im": "banana_eye_R.png"
+    },
+    {
+      "name": "banana | mouth",
+      "bone": "MOUTH",
+      "box": [
+        -0.12,
+        0.79,
+        0.12,
+        0.95
+      ],
+      "pivot": [
+        0,
+        0.87
+      ],
+      "im": "banana_mouth.png"
+    },
+    {
+      "name": "banana | antenna",
+      "bone": "TOP",
+      "box": [
+        -0.045,
+        1.54,
+        0.045,
+        1.78
+      ],
+      "pivot": [
+        0,
+        1.55
+      ],
+      "im": "banana_antenna.png"
+    },
+    {
+      "name": "banana | antenna_light",
+      "bone": "TOP",
+      "box": [
+        -0.1,
+        1.73,
+        0.1,
+        1.91
+      ],
+      "pivot": [
+        0,
+        1.83
+      ],
+      "im": "banana_antenna_light.png"
+    }
+  ],
+  "PEAR": [
+    {
+      "name": "pear | leg_L",
+      "bone": "LEG_L",
+      "box": [
+        -0.30000000000000004,
+        0,
+        -0.16,
+        0.5
+      ],
+      "pivot": [
+        -0.23,
+        0.48
+      ],
+      "im": "pear_leg_L.png"
+    },
+    {
+      "name": "pear | leg_R",
+      "bone": "LEG_R",
+      "box": [
+        0.16,
+        0,
+        0.30000000000000004,
+        0.5
+      ],
+      "pivot": [
+        0.23,
+        0.48
+      ],
+      "im": "pear_leg_R.png"
+    },
+    {
+      "name": "pear | body",
+      "bone": "BODY",
+      "box": [
+        -0.53,
+        0.42,
+        0.53,
+        1.6
+      ],
+      "pivot": [
+        0,
+        1.0
+      ],
+      "im": "pear_body.png"
+    },
+    {
+      "name": "pear | arm_L",
+      "bone": "ARM_L",
+      "box": [
+        -0.55,
+        0.52,
+        -0.43,
+        1.08
+      ],
+      "pivot": [
+        -0.49,
+        1.04
+      ],
+      "im": "pear_arm_L.png"
+    },
+    {
+      "name": "pear | eye_L",
+      "bone": "EYE_L",
+      "box": [
+        -0.28,
+        1.08,
+        -0.1,
+        1.35
+      ],
+      "pivot": [
+        -0.19,
+        1.215
+      ],
+      "im": "pear_eye_L.png"
+    },
+    {
+      "name": "pear | arm_R",
+      "bone": "ARM_R",
+      "box": [
+        0.43,
+        0.52,
+        0.55,
+        1.08
+      ],
+      "pivot": [
+        0.49,
+        1.04
+      ],
+      "im": "pear_arm_R.png"
+    },
+    {
+      "name": "pear | eye_R",
+      "bone": "EYE_R",
+      "box": [
+        0.1,
+        1.08,
+        0.28,
+        1.35
+      ],
+      "pivot": [
+        0.19,
+        1.215
+      ],
+      "im": "pear_eye_R.png"
+    },
+    {
+      "name": "pear | mouth",
+      "bone": "MOUTH",
+      "box": [
+        -0.12,
+        0.79,
+        0.12,
+        0.95
+      ],
+      "pivot": [
+        0,
+        0.87
+      ],
+      "im": "pear_mouth.png"
+    },
+    {
+      "name": "pear | antenna",
+      "bone": "TOP",
+      "box": [
+        -0.045,
+        1.54,
+        0.045,
+        1.78
+      ],
+      "pivot": [
+        0,
+        1.55
+      ],
+      "im": "pear_antenna.png"
+    },
+    {
+      "name": "pear | antenna_light",
+      "bone": "TOP",
+      "box": [
+        -0.1,
+        1.73,
+        0.1,
+        1.91
+      ],
+      "pivot": [
+        0,
+        1.83
+      ],
+      "im": "pear_antenna_light.png"
+    }
+  ],
+  "POMEGRANATE": [
+    {
+      "name": "pomegranate | leg_L",
+      "bone": "LEG_L",
+      "box": [
+        -0.30000000000000004,
+        0,
+        -0.16,
+        0.5
+      ],
+      "pivot": [
+        -0.23,
+        0.48
+      ],
+      "im": "pomegranate_leg_L.png"
+    },
+    {
+      "name": "pomegranate | leg_R",
+      "bone": "LEG_R",
+      "box": [
+        0.16,
+        0,
+        0.30000000000000004,
+        0.5
+      ],
+      "pivot": [
+        0.23,
+        0.48
+      ],
+      "im": "pomegranate_leg_R.png"
+    },
+    {
+      "name": "pomegranate | body",
+      "bone": "BODY",
+      "box": [
+        -0.53,
+        0.42,
+        0.53,
+        1.6
+      ],
+      "pivot": [
+        0,
+        1.0
+      ],
+      "im": "pomegranate_body.png"
+    },
+    {
+      "name": "pomegranate | arm_L",
+      "bone": "ARM_L",
+      "box": [
+        -0.55,
+        0.52,
+        -0.43,
+        1.08
+      ],
+      "pivot": [
+        -0.49,
+        1.04
+      ],
+      "im": "pomegranate_arm_L.png"
+    },
+    {
+      "name": "pomegranate | eye_L",
+      "bone": "EYE_L",
+      "box": [
+        -0.28,
+        1.08,
+        -0.1,
+        1.35
+      ],
+      "pivot": [
+        -0.19,
+        1.215
+      ],
+      "im": "pomegranate_eye_L.png"
+    },
+    {
+      "name": "pomegranate | arm_R",
+      "bone": "ARM_R",
+      "box": [
+        0.43,
+        0.52,
+        0.55,
+        1.08
+      ],
+      "pivot": [
+        0.49,
+        1.04
+      ],
+      "im": "pomegranate_arm_R.png"
+    },
+    {
+      "name": "pomegranate | eye_R",
+      "bone": "EYE_R",
+      "box": [
+        0.1,
+        1.08,
+        0.28,
+        1.35
+      ],
+      "pivot": [
+        0.19,
+        1.215
+      ],
+      "im": "pomegranate_eye_R.png"
+    },
+    {
+      "name": "pomegranate | mouth",
+      "bone": "MOUTH",
+      "box": [
+        -0.12,
+        0.79,
+        0.12,
+        0.95
+      ],
+      "pivot": [
+        0,
+        0.87
+      ],
+      "im": "pomegranate_mouth.png"
+    },
+    {
+      "name": "pomegranate | antenna",
+      "bone": "TOP",
+      "box": [
+        -0.045,
+        1.54,
+        0.045,
+        1.78
+      ],
+      "pivot": [
+        0,
+        1.55
+      ],
+      "im": "pomegranate_antenna.png"
+    },
+    {
+      "name": "pomegranate | antenna_light",
+      "bone": "TOP",
+      "box": [
+        -0.1,
+        1.73,
+        0.1,
+        1.91
+      ],
+      "pivot": [
+        0,
+        1.83
+      ],
+      "im": "pomegranate_antenna_light.png"
+    }
+  ]
+}

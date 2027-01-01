@@ -1,0 +1,39 @@
+{
+  "frames": 24,
+  "elapsed_s": 2.39,
+  "render_fps": 10.04,
+  "workers": 2,
+  "decode_verified": true,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "12/1",
+        "duration": "2.000000",
+        "nb_read_frames": "24"
+      }
+    ]
+  },
+  "qa": {
+    "passed": true,
+    "floor": {
+      "enabled": false,
+      "passed": true,
+      "reason": "no explicit world-space floor_y"
+    },
+    "frames": 24,
+    "actor_poses": 24,
+    "maxima": {
+      "ik_contact_error_px": 0.0,
+      "planted_foot_error_px": 0.0,
+      "bone_length_error_px": 3.907985046680551e-14
+    },
+    "error_count_capped": 0,
+    "counts": {},
+    "scope": "Analytic IK error, 2D body AABB candidates, obstacle boxes, endpoint framing, cue ownership; mesh/alpha intersection and aesthetic quality still require review."
+  }
+}
