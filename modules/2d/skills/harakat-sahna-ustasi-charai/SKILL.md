@@ -2,7 +2,7 @@
 name: harakat-sahna-ustasi-charai
 description: Use the pinned CharAI v2.3.0 backend for fast scripted 2D rehearsal, character acting, deterministic SVG frames, and motion diagnostics. Use existing SquareEyes rig for the user's original characters; this does not retarget its sprites.
 ---
-# Ҳаракат саҳна устаси — CharAI
+# Scene Motion — CharAI
 - Native optional renderer; preserve the existing rig and renderer. It draws a separate skeletal character in SVG. No external audio or gallery.
 - Run `node cli.cjs check demo.char`; refuse errors, inspect diagnostics and intended poses.
 - Run `node cli.cjs frame demo.char /tmp/probe.svg 2.3`; SVG only, deterministic seek.
