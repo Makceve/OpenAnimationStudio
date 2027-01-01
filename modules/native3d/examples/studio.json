@@ -1,0 +1,22 @@
+{
+  "schema":"sceneforge-1",
+  "camera":{"eye":[4,-6,3.4],"target":[0,0,1.1],"fov":41},
+  "sky":[0.33,0.36,0.43],
+  "materials":[
+    {"name":"plaster","rgb":[205,198,183],"roughness":0.88},
+    {"name":"terracotta","rgb":[188,87,57],"roughness":0.7},
+    {"name":"gold","rgb":[206,155,77],"roughness":0.26,"metallic":0.65},
+    {"name":"jade","rgb":[61,133,125],"roughness":0.38}
+  ],
+  "lights":[
+    {"position":[-3,-4,5],"u":[1.3,0,0],"v":[0,1.3,0],"color":[1,0.82,0.65],"power":85},
+    {"position":[3,1,4],"u":[0.8,0,0],"v":[0,0.8,0],"color":[0.6,0.82,1],"power":58}
+  ],
+  "objects":[
+    {"type":"rounded_box","name":"floor","material":"plaster","position":[0,0,-0.12],"size":[15,15,0.24],"radius":0.05},
+    {"type":"rounded_box","name":"pedestal","material":"terracotta","position":[-1.1,0,0.4],"size":[1.2,1.2,0.8],"radius":0.12},
+    {"type":"ellipsoid","name":"sculpture","material":"jade","position":[-1.1,0,1.35],"radii":[0.46,0.46,0.55],"segments":64},
+    {"type":"tube","name":"gold_column","material":"gold","position":[1.1,0,0],"end":[0,0,1.25],"radius_bottom":0.33,"radius_top":0.24,"segments":48},
+    {"type":"ellipsoid","name":"gold_orb","material":"gold","position":[1.1,0,1.65],"radii":[0.43,0.43,0.43],"segments":64}
+  ]
+}

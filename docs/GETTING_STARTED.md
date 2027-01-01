@@ -66,3 +66,7 @@ The planner also recognizes selected Uzbek and Russian keywords. For 2D, follow 
 - Report a reproducible problem with `--doctor` output and a minimal prompt at [Issues](https://github.com/Makceve/OpenAnimationStudio/issues). Do not attach private or unauthorized media.
 
 [Home](../README.md) · [Testing](../TESTING.md) · [Contributing](../CONTRIBUTING.md)
+
+## Native CPU rendering (Linux)
+
+For faster lit previews, build the optional original SceneForge backend with `cd modules/native3d && bash build.sh`. Return to the repository root and run `python animate_native.py "blue robot jumps then waves in a snowy garden" --out native1`. See [native engine documentation](../modules/native3d/README.md) for the actual benchmark, dependencies and limitations.

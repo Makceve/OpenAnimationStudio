@@ -1,0 +1,8 @@
+{
+  "fps":60,"width":720,"height":1280,"intro_frames":15,"outro_frames":18,
+  "turns":[
+    {"speaker":0,"text":"Where are my keys?","expression":"concern","intensity":0.94,"gesture":0.68,"gap_frames":10},
+    {"speaker":1,"text":"On the sofa!","expression":"surprise","intensity":0.92,"gesture":0.8,"gap_frames":10},
+    {"speaker":0,"text":"Oh! Thank you.","expression":"happy","intensity":1.0,"gesture":0.86,"gap_frames":10}
+  ]
+}

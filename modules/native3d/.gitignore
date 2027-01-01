@@ -1,0 +1,10 @@
+/sceneforge
+/scene-batch
+/dialogue-sync
+/*.new
+/core_v2/squareeyes
+/core_v2/build/
+/core_v2/*.new
+/examples/assets/
+/output/
+*.oasmesh

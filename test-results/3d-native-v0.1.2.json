@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "engine": "SquareEyes SceneForge CPU V4.1 + rigid mesh bridge",
+  "mode": "turbo",
+  "spp": 8,
+  "workers": 2,
+  "threads_per_worker": 2,
+  "editable_blend": true,
+  "blender_rendered_frames": 0,
+  "frames": 24,
+  "build_scene_seconds": 5.244,
+  "mesh_export_seconds": 2.385,
+  "native_render_and_encode_seconds": 2.086,
+  "total_seconds": 9.999,
+  "native_frames_per_second": 11.504,
+  "sum_native_process_seconds": 3.595,
+  "native_camera": {
+    "schema": 1,
+    "frames": [
+      "frame_00000.json",
+      "frame_00001.json",
+      "frame_00002.json",
+      "frame_00003.json",
+      "frame_00004.json",
+      "frame_00005.json",
+      "frame_00006.json",
+      "frame_00007.json",
+      "frame_00008.json",
+      "frame_00009.json",
+      "frame_00010.json",
+      "frame_00011.json",
+      "frame_00012.json",
+      "frame_00013.json",
+      "frame_00014.json",
+      "frame_00015.json",
+      "frame_00016.json",
+      "frame_00017.json",
+      "frame_00018.json",
+      "frame_00019.json",
+      "frame_00020.json",
+      "frame_00021.json",
+      "frame_00022.json",
+      "frame_00023.json"
+    ],
+    "mesh_count": 55,
+    "camera_bounds": [
+      0.33091,
+      0.05776,
+      0.71269,
+      0.90978
+    ],
+    "camera": "narrow perspective approximation of original orthographic framing",
+    "checked_integer_frames": 24
+  },
+  "video": {
+    "width": 480,
+    "height": 270,
+    "r_frame_rate": "12/1",
+    "nb_read_frames": "24"
+  },
+  "limits": [
+    "Rigid mesh objects only; not skinned mesh deformation",
+    "Native camera approximates orthographic camera with perspective",
+    "Lighting and shading differ from Cycles",
+    "Independent per-frame renderer processes; no temporal reuse across frames",
+    "No automatic speech or lip-sync inference"
+  ]
+}

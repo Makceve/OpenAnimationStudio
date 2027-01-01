@@ -1,0 +1,7 @@
+{
+ "schema":"sceneforge-1",
+ "camera":{"eye":[5,-12,7],"target":[5,0,1],"fov":45},
+ "materials":[{"name":"stone","rgb":[174,169,160],"roughness":0.85}],
+ "lights":[{"position":[4,-4,12],"color":[1,0.85,0.6],"power":140}],
+ "objects":[{"type":"rounded_box","name":"modular_panel","size":[0.7,0.8,0.6],"radius":0.1,"segments":2,"material":"stone","repeat":1000,"step":[0.8,0,0],"position":[0,0,0.3]}]
+}

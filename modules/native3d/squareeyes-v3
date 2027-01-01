@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ "${1:-}" == "scene" || "${1:-}" == "sceneforge" ]]; then
+  shift; exec "$HERE/sceneforge" "$@"
+elif [[ "${1:-}" == "--help" || $# == 0 ]]; then
+  echo "SquareEyes C++ Engine V3 – SceneForge CPU"
+  echo "  squareeyes-v3 scene --help"
+  echo "  squareeyes-v3 <existing engine V2.1 command> [args]"
+  echo "  squareeyes-v3 doctor"
+  exit 0
+fi
+CORE="${SQUAREEYES_CORE:-$HERE/../Noxat_Clay_Engine/squareeyes}"
+if [[ ! -x "$CORE" ]]; then CORE="$HERE/core_v2/squareeyes"; fi
+if [[ ! -x "$CORE" ]]; then echo "V2.1 core unavailable. Set SQUAREEYES_CORE or build core_v2/build.sh." >&2; exit 1; fi
+exec "$CORE" "$@"

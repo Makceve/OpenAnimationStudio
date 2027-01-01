@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ "${1:-}" == "scene" || "${1:-}" == "sceneforge" ]]; then
+ shift
+ mode=temporal
+ for arg in "$@"; do if [[ "$arg" == "--mode" || "$arg" == "--aperture" ]]; then mode=; break; fi; done
+ if [[ -n "$mode" ]]; then exec "$HERE/sceneforge" --mode "$mode" "$@"; fi
+ exec "$HERE/sceneforge" "$@"
+elif [[ "${1:-}" == "dialogue" ]]; then
+ shift; exec "$HERE/dialogue-sync" "$@"
+elif [[ "${1:-}" == "scene-batch" ]]; then
+ shift; exec "$HERE/scene-batch" "$@"
+elif [[ "${1:-}" == "--help" || $# == 0 ]]; then
+ printf '%s\n' 'SquareEyes C++ Engine V4.1 – Dialogue QA' '  squareeyes-v41 scene --help' '  squareeyes-v41 scene-batch MANIFEST.csv NEW_DIR CPU_budget max_workers RAM_budget_MB' '  squareeyes-v41 <existing V2.1 command> [args]'
+ exit 0
+fi
+CORE="${SQUAREEYES_CORE:-$HERE/core_v2/squareeyes}"
+exec "$CORE" "$@"

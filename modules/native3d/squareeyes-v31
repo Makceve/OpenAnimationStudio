@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ "${1:-}" == "scene" || "${1:-}" == "sceneforge" ]]; then
+  shift
+  mode=turbo
+  for arg in "$@"; do
+    if [[ "$arg" == "--mode" || "$arg" == "--aperture" ]]; then mode=; break; fi
+  done
+  if [[ -n "$mode" ]]; then exec "$HERE/sceneforge" --mode "$mode" "$@"; fi
+  exec "$HERE/sceneforge" "$@"
+elif [[ "${1:-}" == "--help" || $# == 0 ]]; then
+  printf '%s\n' 'SquareEyes C++ Engine V3.1 – SceneForge Turbo CPU' '  squareeyes-v31 scene --help' '  squareeyes-v31 scene --mode ultra|turbo|path [args]' '  squareeyes-v31 <existing V2.1 command> [args]'
+  exit 0
+fi
+CORE="${SQUAREEYES_CORE:-$HERE/core_v2/squareeyes}"
+if [[ ! -x "$CORE" ]]; then echo "Build core_v2/build.sh or set SQUAREEYES_CORE." >&2; exit 1; fi
+exec "$CORE" "$@"
